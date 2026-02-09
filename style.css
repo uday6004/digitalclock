@@ -1,0 +1,46 @@
+:root {
+    --bg-color: #f4f4f4;
+    --text-color: #333;
+    --clock-bg: #ffffff;
+}
+
+[data-theme='dark'] {
+    --bg-color: #1a1a1a;
+    --text-color: #f4f4f4;
+    --clock-bg: #333;
+}
+
+body {
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    transition: all 0.3s ease;
+}
+
+.container {
+    text-align: center;
+}
+
+.clock {
+    font-size: 5rem;
+    font-weight: bold;
+    padding: 20px 40px;
+    background: var(--clock-bg);
+    border-radius: 15px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+button {
+    margin-bottom: 20px;
+    padding: 10px 20px;
+    cursor: pointer;
+    border: none;
+    border-radius: 5px;
+    background: #007bff;
+    color: white;
+}
